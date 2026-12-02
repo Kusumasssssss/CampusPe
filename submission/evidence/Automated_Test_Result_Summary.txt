@@ -1,0 +1,13 @@
+CampusPe Selenium/JUnit execution summary
+Command: mvn -o -B test (IntelliJ terminal)
+Completed: 2026-12-02 09:00:33 IST
+Test class: tests.CampusPeSmokeTest
+Tests run: 6
+Failures: 0
+Errors: 0
+Skipped: 0
+Result: BUILD SUCCESS
+Duration: 300.0 seconds
+
+Per-scenario automated screenshots use filenames beginning AUTOMATED_TC_ in this folder.
+The IntelliJ terminal screenshot and Surefire text/XML reports are included as supporting evidence.
